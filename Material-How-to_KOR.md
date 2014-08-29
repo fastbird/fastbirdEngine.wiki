@@ -49,6 +49,8 @@ data/shaders에 넣으면 좋습니다.
 있게 됩니다 . 아래 내용은 /Code/Engine/Renderer/Shaders/Constants.h 의 
 일부분입니다.
 
+Constants.h
+
 	cbuffer MATERIAL_CONSTANTS
 		#ifndef CPP
 			: register (b2)
@@ -60,10 +62,11 @@ data/shaders에 넣으면 좋습니다.
 		float4 gEmissiveColor;
 	};
 
-
 * `<Textures>` : 텍스쳐를 정의합니다. slot 은 셰이더 내의 레지스터 번호를 의미하고,
 0일 경우 셰이더 내에서 t0과 s0를 사용하게 됩니다. 아래는 Code/Engine/Renderer/Shaders/mesh.hlsl
 의 텍스쳐 정의부분입니다.
+
+mesh.hlsl 
 
 	Texture2D  gDiffuseTexture : register(t0);
 	SamplerState gDiffuseSampler : register(s0);
@@ -100,7 +103,7 @@ data/shaders에 넣으면 좋습니다.
 
 
 과 같고 위의 경우 ENV_TEXTURE와 PRE_MULTIPLIED_ALPHA가 정의되어서 셰이더 파일
-내에서 #ifdef로 원하는 조건으로 컴파일을 할 수 있게 됩니다. 엔진단에서의
+내에서 #ifdef로 원하는 조건으로 컴파일을 할 수 있게 됩니다. 엔진에서의
 개수제한은 없습니다.
 
 * `<Shaders>` : 셰이더 파일에 정의되어 있는 셰이더 함수 종류를 명시합니다. 아래처럼
