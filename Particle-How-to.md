@@ -115,9 +115,9 @@ while you are running the game, and edit/save it then you can see the modificati
 applied to the game immediately. this is necessary for fast development iteration.
 
 Also you can use runtime editing feature while editing your new particle.
-Open the console(press `) and type EditParticle `<emitterid>`.
+Open the console(press \`) and type `EditParticle <emitterid>`.
 Then the emitter will be loaded in the center of screen and the camera will orbit
-around the emitter. if you want to check the moving particle, type MoveEditParticle 1
+around the emitter. if you want to check the moving particle, type `MoveEditParticle 1`
 in the console. then the particle will move like pendulum. 
 
 ![](http://jungwan.net/imgs/particles.jpg)
