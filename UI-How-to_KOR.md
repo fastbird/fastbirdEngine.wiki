@@ -42,12 +42,12 @@
 		btnClose->SetProperty(UIProperty::TEXT_VALIGN, "middle");
 	}
 	
-위와 같이 코딩하면  'Welcome to fastbird engine!' 라는 텍스트를 중앙에 보여주고 OK와 Close 버튼을 보여주는 창이 완성됩니다. 지원하는 모든 ComponentType과 UIProperty들은 이 문서의 끝부분에 정리되어 있습니다.
+위와 같이 코딩하면  'Welcome to fastbird engine!' 라는 텍스트를 중앙에 보여주고 OK와 Close 버튼이 달려있는 창이 완성됩니다. 지원하는 모든 ComponentType과 UIProperty들은 이 문서의 끝부분에 정리되어 있습니다.
 
 
 ## UI 파일을 사용하기
 
-UI를 파일에 정의해서 사용하면 UI Hot-reloading기능을 사용할 수가 있어서 매우 편리합니다. 아래는 ui파일을 읽어들이면 위와 동일한 창이 만들어 집니다.
+UI를 파일에 정의하면 UI Hot-reloading기능을 사용할 수가 있어서 매우 편리합니다. 아래 ui파일을 읽어들이면 위와 동일한 창이 만들어 집니다.
 
 **WelcomeUI.ui 파일**
 
@@ -59,7 +59,7 @@ UI를 파일에 정의해서 사용하면 UI Hot-reloading기능을 사용할 �
 	</component>
 </UI>
 
-파일이 정의되면 이제 WelcomeUI::Initialize() 함수에서 읽어드립니다.
+파일을 만든 후에 WelcomeUI::Initialize()를 수정하여 읽어드립니다.
 
 	bool WelcomeUI::Initialize()
 	{
@@ -87,7 +87,7 @@ UI를 파일에 정의해서 사용하면 UI Hot-reloading기능을 사용할 �
 		}
 	}
 	
-게임단에 UI 핫 리로딩 기능이 들어있어서(EngineApp 프로젝트 참고) .ui 파일이 수정되면 바로 그 내용이 화면에 적용됩니다. 핫리로딩 기능은 엔진에 File Modification Notifier를 등록해서 변경이 감지될 때 게임단에서 리로딩이 됩니다. 자세한 코드는 EngineApp 프로젝트의 main.cpp와 UI.cpp파일을 참고해주세요 (RegisterFileChangeListener로 검색)
+핫리로딩 기능은 .ui 파일이 수정되면 게임에 알려주어 그 내용이 바로 화면에 적용될 수 있게 해줍니다. 이를 위해서는 엔진에 File Modification Notifier를 등록해서 변경을 게임프로젝트로 알려주도록 해야 합니다. 자세한 코드는 EngineApp 프로젝트의 main.cpp와 UI.cpp파일을 참고해주세요 (RegisterFileChangeListener로 검색)
 
 
 
@@ -98,7 +98,7 @@ UI를 파일에 정의해서 사용하면 UI Hot-reloading기능을 사용할 �
 	npos="0.1, 0.1"
 	nposX="0.1" nposY="0.1"
 
-pixel 단위로 위치를 입력할 때는 아래와 같은 구문을 같고 부모와 상관없이 절대값입니다. 크기가 절대값이라는 이야기고 실제 포지셔닝은 부모위치를 기중으로 상대적입니다.
+pixel 단위로 위치를 입력할 때는 아래와 같은 구문을 같고 부모와 상관없이 절대값입니다. 크기가 절대값이라는 이야기고 실제 포지셔닝은 부모 위치를 기중으로 상대적입니다.
 
 	pos="10, 10"
 	posX="10" posY="10"
