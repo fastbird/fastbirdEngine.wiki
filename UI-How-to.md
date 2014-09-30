@@ -48,7 +48,7 @@ Now, you have a window box displaying a static text "Welcome to fastbird engine!
 
 ## Creating UIs with .ui file format.
 
-If you use the .ui file to create UIs, it is very convinient since the UI can be hot reloaded whenever you modifies the .ui file. The above ui can be defined in .ui file like below.
+If you use the .ui file to create UIs, it is very convinient since the UI can be hot reloaded whenever you modify the .ui file. The above ui can be defined in .ui file like below.
 
 **WelcomeUI.ui**
 
