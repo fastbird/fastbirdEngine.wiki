@@ -4,7 +4,7 @@ In this document, we will discuss about fastbird engine's UI system
 
 ## Creating UIs in the program code.
 
-This code is a simple OK/Close dialog.
+This code is for creating a simple OK/Close dialog.
 
 	bool WelcomeUI::Initialize()
 	{
