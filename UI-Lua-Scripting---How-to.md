@@ -4,7 +4,7 @@ fastbird-engine supports ui scripts from 2014-Oct version. It is recommended to 
 
 ## Define a script for the UI.
 
-To see how to define a script for a UI check the listing 1.
+To see how to define a script for a UI, see the listing 1.
 
 	<UI name="FleetUI" script="data/ui/FleetUI.lua">
 	<component name="FleetUIMain" type="Window" pos="130, 180" size="600, 540" TITLEBAR="Fleet Information" USE_WND_FRAME="true" NO_BACKGROUND="false" BACK_COLOR="0, 0, 0, 0.7">
