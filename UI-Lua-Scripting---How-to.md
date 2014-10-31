@@ -49,6 +49,7 @@ Currently the engine is supporting the following ui events.(UI/IEventHandler.h)
 To support UI lua scripting, the following C functions are registered to lua global environment.
 
 * LUA_SETCFUNCTION(mL, SetVisibleLuaUI);
+
 Control Visibility. Example) SetVisibleLuaUI("FleetUI", true)
 
 * LUA_SETCFUNCTION(mL, GetVisibleLuaUI);
