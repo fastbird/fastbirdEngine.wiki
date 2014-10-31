@@ -21,7 +21,7 @@ To see how to define a script for a UI, see the listing 1.
 		
 Listing 1. Defining a script.
 
-'script' attribute is used to define the script for the ui. <Events> tag also added to link events to Lua functions. In the above example, when the UI 'FleetUI' is going to visible, the function FleetUI:OnVisible() will be called.
+'script' attribute is used to define the script for the ui. `Events` tag also added to link events to Lua functions. In the above example, when the UI 'FleetUI' is going to visible, the function FleetUI:OnVisible() will be called.
 
 ## Events
 Currently the engine supporting the following ui events.(UI/IEventHandler.h)
