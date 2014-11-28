@@ -28,7 +28,7 @@
 
 * `width`, `height` : 텍스쳐의 사이즈
 
-* `format` : 텍스쳐의 포멧. DXGI의 포멧과 동일하다. 이미지 텍스쳐의 경우는 주로 `PIXEL_FORMAT_R8G8B8A8_UNORM` 를 넘겨주면 되고, 지원되는 모든 텍스쳐 포멧은 RenderEnums.hdml  `PIXEL_FORMAT Enum`을 확인하면 된다.
+* `format` : 텍스쳐의 포멧. DXGI의 포멧과 동일하다. 이미지 텍스쳐의 경우는 주로 `PIXEL_FORMAT_R8G8B8A8_UNORM` 를 넘겨주면 되고, 지원되는 모든 텍스쳐 포멧은 RenderEnums.h의  `PIXEL_FORMAT Enum`을 확인하면 된다.
 
 * `usage` :  지원되는 Usage는 아래와 같다.
  * `BUFFER_USAGE_DEFAULT` : GPU에의해 read/write되는 텍스쳐. 주로 사용되는 Usage.
