@@ -199,7 +199,8 @@ RenderToTexture 클래스는 사용자가 수동으로 렌더 타겟을 생성�
 
 순이다. 우리가 가져오려는 데이터는 LOD2에 있기 때문에 아래와 같은 식으로 인덱스를 찾을 수 있다.
 
-	unsigned subResource = i * (maxLod+1) + usingLod; // maxLod에 10이 들어있다. 그래서 +1.
+	// maxLod에 10이 들어있다. 그래서 +1.
+	unsigned subResource = i * (maxLod+1) + usingLod; 
 			
 			
 ## Dynamic혹은 Staging 텍스쳐 맵핑하기
