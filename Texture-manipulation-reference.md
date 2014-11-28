@@ -2,7 +2,8 @@
 
 ## 파일에서 텍스쳐 읽기
 
-	ITexture* IRenderer::CreateTexture(const char* file, ITexture* pReloadingTexture /*=0*/)
+	ITexture* IRenderer::CreateTexture(const char* file, 
+		ITexture* pReloadingTexture /*=0*/)
 
 파일에서 텍스쳐를 읽어드릴 때는 이 함수를 사용한다. `file` 인자는 파일 위치이다. 
 `pReloadingTexture`는 내부적으로 핫리로딩 기능이 발동되었을 때만 사용된다. 보통 0을 넘겨주면 된다.
@@ -11,12 +12,14 @@
 
 **예)** 
 
-	SmartPtr<ITexture> pLoadedTexture = gFBEnv->pRenderer->CreateTexture("data/textures/mytexture.dds");
+	SmartPtr<ITexture> pLoadedTexture = gFBEnv->pRenderer->CreateTexture(
+		"data/textures/mytexture.dds");
 
 
 ## 런타임에 텍스쳐 생성하기
 
-	ITexture* IRenderer::CreateTexture(void* data, int width, int height, PIXEL_FORMAT format, BUFFER_USAGE usage,
+	ITexture* IRenderer::CreateTexture(void* data, int width, int height, 
+		PIXEL_FORMAT format, BUFFER_USAGE usage, 
 		int buffer_cpu_access, int type)
 	
 이 함수는 런타임에 텍스쳐를 생성하기 위해 사용한다.
@@ -78,32 +81,31 @@ RenderToTexture 클래스는 사용자가 수동으로 렌더 타겟을 생성�
 
 	// 카메라 세팅
 	ICamera* cam = rtt->GetCamera();
-	cam->SetNearFar(0.01f, 100.0f);
-	// calc cam dist to enclose the mesh.
-	float theta = cam->GetFOV()*.5f;
-	float tanTheta = tan(theta);
-	IMeshObject* pMeshObject = GetMeshObject();
-	assert(pMeshObject);
-	mPortraitCamDist = pMeshObject->GetBoundingVolume()->GetRadius() / tanTheta + 0.01f;
-	mPortraitCamDist *= 1.3f;
-	auto spatial = OwnerGetComponent(SpatialComponent);
-	cam->SetPos(spatial->GetPos() + gCommon->pWorldManager->GetCurrentSpot()->GetLightDir() * mPortraitCamDist);
-	cam->SetDir(-gCommon->pWorldManager->GetCurrentSpot()->GetLightDir());
+	cam->SetNearFar(0.01f, 100.0f);	
+	Vec3 pos() // camera pos
+	Vec3 dir() // camera dir
+	cam->SetPos(pos);
+	cam->SetDir(dir);
 
 	// Scene 세팅. 이 경우 메시 오브젝트 하나만 붙였다.
+	IMeshObject* pMeshObject = GetMeshObject();
+	assert(pMeshObject);
 	rtt->GetScene()->AttachObject(pMeshObject);
 
 	// 렌더타겟 세팅.
 	Vec2I size(128, 128);
-	rtt->SetColorTextureDesc(size.x, size.y, PIXEL_FORMAT_R8G8B8A8_UNORM, true, false, false);
-	rtt->SetDepthStencilDesc(size.x, size.y, PIXEL_FORMAT_D16_UNORM, false, false);
+	rtt->SetColorTextureDesc(size.x, size.y, PIXEL_FORMAT_R8G8B8A8_UNORM, 
+		true, false, false);
+	rtt->SetDepthStencilDesc(size.x, size.y, PIXEL_FORMAT_D16_UNORM, false, 
+		false);
 
 	rtt->Render();
 
 	SmartPtr<ITexture> pResultTexture = rtt->GetRenderTargetTexture();
 	gEnv->pRenderer->DeleteRenderToTexture(rtt);
 
-	return pResultTexture; // 렌더링된 결과물 텍스쳐. 셰이더로 바인딩 할 수 있다.
+	// 렌더링된 결과물 텍스쳐. 셰이더로 바인딩 할 수 있다.
+	return pResultTexture; 
 
 
 ### RTT를 활용하여 런타임에 환경맵 생성하기
@@ -115,8 +117,11 @@ RenderToTexture 클래스는 사용자가 수동으로 렌더 타겟을 생성�
 		if (!mRT)
 		{
 			mRT = gFBEnv->pRenderer->CreateRenderToTexture(false);
-			// 아래 함수의 인자 설명 : IRenderToTexture::SetColorTextureDesc(width, height, format, IsshaderResource, NeedTogenerateMipmap, IsCubemap)
-			mRT->SetColorTextureDesc(ENV_SIZE, ENV_SIZE, PIXEL_FORMAT_R8G8B8A8_UNORM, true, true, true);
+			// 아래 함수의 인자 설명 : 
+			// IRenderToTexture::SetColorTextureDesc(width, height, format, 
+			// 			IsShaderResource, NeedTogenerateMipmap, IsCubemap)
+			mRT->SetColorTextureDesc(ENV_SIZE, ENV_SIZE, 
+				PIXEL_FORMAT_R8G8B8A8_UNORM, true, true, true);
 		}
 		
 		ITexture* pTexture = mRT->GetRenderTargetTexture();
@@ -154,10 +159,12 @@ RenderToTexture 클래스는 사용자가 수동으로 렌더 타겟을 생성�
 예를들어 위에서 생성한 큐브맵의 3번째 LOD를 읽고 싶을 경우는 아래와 같이 한다.
 
 	const int usingLod = 2; // if ENV_SIZE == 1024, we are using 256 size.
-	const int width = (int)(ENV_SIZE / pow(2, usingLod)); // 가장 세밀한 LOD에서 텍스쳐 사이즈가 1024면 width가 256이 된다.
+	// 가장 세밀한 LOD에서 텍스쳐 사이즈가 1024면 width가 256이 된다.
+	const int width = (int)(ENV_SIZE / pow(2, usingLod)); 
 	// BUFFER_USAGE_STAGING을 명시해서 스테이징 텍스쳐(CPU에서 조작가능한)를 생성해준다.
-	SmartPtr<ITexture> pStaging = gFBEnv->pRenderer->CreateTexture(0, width, width, PIXEL_FORMAT_R8G8B8A8_UNORM,
-		BUFFER_USAGE_STAGING, BUFFER_CPU_ACCESS_READ, TEXTURE_TYPE_CUBE_MAP);
+	SmartPtr<ITexture> pStaging = gFBEnv->pRenderer->CreateTexture(0, width, 
+		width, PIXEL_FORMAT_R8G8B8A8_UNORM,	BUFFER_USAGE_STAGING, 
+		BUFFER_CPU_ACCESS_READ, TEXTURE_TYPE_CUBE_MAP);
 	for (int i = 0; i < 6; i++)
 	{
 		// 이 면에 맞는 서브리소스 인덱스를 계산한다.
@@ -169,8 +176,8 @@ RenderToTexture 클래스는 사용자가 수동으로 렌더 타겟을 생성�
 
 위 예제에서  CopyToStaging은 아래와 같이 정의되어 있다.
 
-	void ITexture::CopyToStaging(ITexture* dst, UINT dstSubresource, UINT dstX, UINT dstY, UINT dstZ,
-				UINT srcSubresource, Box3D* srcBox)
+	void ITexture::CopyToStaging(ITexture* dst, UINT dstSubresource, UINT dstX, 
+		UINT dstY, UINT dstZ, UINT srcSubresource, Box3D* srcBox)
 			
 * `dst` : 목적지 Staging Texture의 포인터.
 * `dstSubresource` : 목적지의 서브 리소스 인덱스. 위의 예제에서는 각 cubemap의 면들이 subresource의 인덱스가 된다.
@@ -199,7 +206,7 @@ RenderToTexture 클래스는 사용자가 수동으로 렌더 타겟을 생성�
 
 ITexture::Map() 함수를 사용하여 텍스쳐를 매핑할 수 있다. 아래는 예제 코드.
 
-	//----------------------------------------------------------------------------
+	//--------------------------------------------------------------------------
 	void Material::RefreshColorRampTexture(int slot, BINDING_SHADER shader)
 	{
 		ITexture* pTexture = 0;
@@ -215,7 +222,8 @@ ITexture::Map() 함수를 사용하여 텍스쳐를 매핑할 수 있다. 아래
 			// bar position is already updated. generate ramp texture data.
 			cr.GenerateColorRampTextureData(128);
 			
-			unsigned int *pixels = (unsigned int*)data.pData; // 이 메모리 주소에 데이터를 쓰면 된다.
+			// 이 메모리 주소에 데이터를 쓰면 된다.
+			unsigned int *pixels = (unsigned int*)data.pData; 
 			for(unsigned x = 0; x < 128; x++) 
 			{
 				pixels[127-x] = cr[x].Get4Byte();
