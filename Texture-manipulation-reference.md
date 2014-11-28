@@ -72,7 +72,7 @@ RenderToTexture 클래스는 사용자가 수동으로 렌더 타겟을 생성�
 
 	IRenderToTexture* IRenderer::CreateRenderToTexture(bool everyframe)
 
-함수를 사용한다. 사용이 완료된 후에는 IRendererDeleteRenderToTexture(IRendertoTexture* p) 를 호출해 준다. 아래는 RTT를 사용하는 2가지 예이다.
+함수를 사용한다. 사용이 완료된 후에는 IRenderer::DeleteRenderToTexture(IRendertoTexture* p) 를 호출해 준다. 아래는 RTT를 사용하는 2가지 예이다.
 
 ### RTT를 사용하여 오브젝트를 텍스쳐에 렌더링 하기.
 
