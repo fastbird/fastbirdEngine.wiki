@@ -110,6 +110,7 @@ use this function. After you are done with it, call IRenderer::DeleteRenderToTex
 	return pResultTexture; 
 
 ![Generated with RTT](http://jungwan.net/imgs/rendertargets.gif)
+[Figure 1] Generated with RTT.
 
 ### Dynamic environment map generation with RTT
 
