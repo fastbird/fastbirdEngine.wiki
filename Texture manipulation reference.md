@@ -109,6 +109,7 @@ use this function. After you are done with it, call IRenderer::DeleteRenderToTex
 	// return the result texture. can be bound to shaders.
 	return pResultTexture; 
 
+![Generated with RTT](http://jungwan.net/img/rendertargets.gif)
 
 ### Dynamic environment map generation with RTT
 
