@@ -107,6 +107,8 @@ RenderToTexture 클래스는 사용자가 수동으로 렌더 타겟을 생성�
 	// 렌더링된 결과물 텍스쳐. 셰이더로 바인딩 할 수 있다.
 	return pResultTexture; 
 
+![Generated with RTT](http://jungwan.net/imgs/rendertargets.gif)
+[그림 1] RTT 기능을 사용하여 생성된 이미지들.
 
 ### RTT를 활용하여 런타임에 환경맵 생성하기
 
