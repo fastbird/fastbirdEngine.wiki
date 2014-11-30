@@ -197,9 +197,9 @@ ITexture::CopyToStaging defined like this.
 		.
 
 
-		11 : LOD0 of the first texture
-		12 : LOD1 of the first texture
-		13 : LOD2 of the first texture
+		11 : LOD0 of the second texture
+		12 : LOD1 of the second texture
+		13 : LOD2 of the second texture
 
 We can calculate the indices what we want to reference with the following equation.
 
