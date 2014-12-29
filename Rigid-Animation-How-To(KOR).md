@@ -25,3 +25,5 @@ fastbird-engine은 Transformation 에니메이션을 포함한 Collada(.dae) 데
 	Animation::PlayAction(const std::string& name, bool immediate, bool reverse)
 	
 `name`은 .actions 파일에 작성해 둔 동작 이름입니다. `immediate`가 true이면 현재 플레이하고 있는 동작을 바로 중지하고 시작합니다. `reverse`가 true이면 에니메이션을 거꾸로 출력합니다. 포대가 함선에서 올라오는 에니메이션만 만들면 reverse 기능으로 내려가는 모습을 출력할 수 있습니다.
+
+이 시스템을 사용하는 간단한 채굴 에니메이션 : http://youtu.be/Zq6gnesBndM
