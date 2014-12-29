@@ -20,3 +20,5 @@ Now you can use IEngine::GetMeshObject() or IEngine::GetMeshGroup() function as 
 	Animation::PlayAction(const std::string& name, bool immediate, bool reverse)
 	
 `name` is what you wrote in the .actions file. If `immediate` is true, then the previous animation is canceled and the new animation is played immediately. If `reverse` is true, the animation is played reversely. So you can create only one animtion for weapon-ready animation and you play it reversely when weapon is going to idle state.
+
+Simple mining animation using this system: http://youtu.be/Zq6gnesBndM
