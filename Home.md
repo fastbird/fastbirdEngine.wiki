@@ -1,6 +1,8 @@
 Welcome to the fastbirdEngine wiki!
 
 * English
+ * [[Gimp Layer Information exporter]]
+ * [[Rigid Animation How-To]]
  * [[Texture manipulation reference]]
  * [[UI Lua Scripting - How-to]]
  * [[UI-How-to]]
@@ -9,6 +11,8 @@ Welcome to the fastbirdEngine wiki!
  * [[2014-July-How-to Basics | 2014-July-How-to]]
 
 * Korean
+ * [[Gimp Layer Information exporter(KOR)]]
+ * [[Rigid Animation How-To(KOR)]]
  * [[Texture manipulation reference(KOR)]]
  * [[UI Lua Scripting - How-to_KOR]]
  * [[UI-How-to_KOR]]
