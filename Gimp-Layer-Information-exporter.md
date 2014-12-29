@@ -18,10 +18,11 @@ It is convinient if you modify the following lines in the export_layers_info.py 
 	gDDSPath = "D:\\projects\\fastbird-engine\\data\\textures\\gameui.dds"
 
 	
-If you run the plug-in it will export a .xml files for atlas information and uncompressed dds file of current editing image. If you want to have a compressed one you can modify the following variable. just Ctrl+F to find.
+If you run the plug-in it will export a .xml files for atlas information and an uncompressed dds file of the current editing image. If you want to have a compressed one you can modify the following variable. just Ctrl+F to find.
 
 	#Compression format (0 = None, 1 = BC1/DXT1, 2 = BC2/DXT3, 3 = BC3/DXT5, 4 = BC3n/DXT5nm,
 	#5 = BC4/ATI1N, 6 = BC5/ATI2N, 7 = RXGB (DXT5), 8 = Alpha Exponent (DXT5), 9 = YCoCg (DXT5), 10 = YCoCg scaled (DXT5))
 	compression_format = 0
 
 ![](http://jungwan.net/imgs/exportLayersInfo2.gif)
+Exported layer information.
