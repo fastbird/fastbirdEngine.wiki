@@ -26,3 +26,5 @@ If you run the plug-in it will export a .xml files for atlas information and an 
 
 ![](http://jungwan.net/imgs/exportLayersInfo2.gif)
 Exported layer information.
+
+* You need Gimp dds plugin also. : http://registry.gimp.org/node/70
