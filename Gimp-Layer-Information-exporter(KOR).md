@@ -26,3 +26,5 @@ export_layers_info.py 파일 안에 아래 설정값들을 변경하면 기본 �
 
 ![](http://jungwan.net/imgs/exportLayersInfo2.gif)
 출력된 레이어 정보.
+
+* 김프 dds 플러그인도 설치가 되어 있어야 합니다. : http://registry.gimp.org/node/70
