@@ -125,6 +125,6 @@ static object(mass가 0)의 경우에는 Convex Shape을 사용할 수 있습니
 
 ![](http://jungwan.net/imgs/col_define2.png)
 
-아래 동영상은 이 시스템을 이용하여 충돌과 파괴를 구현한 모습입니다.
+아래 동영상은 이 시스템을 이용하여 충돌과 파괴를 구현한 결과입니다.
 
 동영상 : http://youtu.be/TXi11r5xzPI
