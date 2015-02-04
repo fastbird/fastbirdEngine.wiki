@@ -205,5 +205,3 @@ material파일을 변경해서 저장하면 변경내용이 즉시 게임에 반
 아래 그림처럼요.
 
 ![](http://jungwan.net/imgs/materialdae.jpg)
-
-이 매테리얼 시스템은 GitHub( https://github.com/fastbird/fastbirdEngine )에 있는 프로젝트를 컴파일 하여 확인 하실 수 있습니다.
