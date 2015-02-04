@@ -126,4 +126,3 @@ GetParticleEmitter()의 두번째 인자기 true이고 SmartPtr을 사용하여 
 
 ![](http://jungwan.net/imgs/particles.jpg)
 
-GitHub(https://github.com/fastbird/fastbirdEngine)에 있는 EngineApp 프로젝트를 컴파일하여 동작을 테스트할 수 있습니다.
