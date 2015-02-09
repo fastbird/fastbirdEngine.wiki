@@ -121,7 +121,7 @@ The ship above has three collision shapes. This shape information is imported wh
 
 ![](http://jungwan.net/imgs/col_define_process.gif)
 
-You can use convex shapes for static objects(mass is zero). To use convex shape, set the node name to '_COL_MESH_blahblah' in the Blender. You may need to decrease the number of vertices of original mesh.
+You can use mesh shapes for static objects(mass is zero). To use mesh shapes, set the node name to '_COL_MESH_blahblah' in the Blender. You may need to decrease the number of vertices of original mesh.
 
 ![](http://jungwan.net/imgs/col_define2.png)
 
