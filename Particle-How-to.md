@@ -32,6 +32,23 @@ A particle emitter is defined like the below. This content is the part of data/p
 			Intensity="1.0, 1.0"
 		/>
 		
+		<!-- for Point lights -->
+		<ParticleTemplate pointLightRangeMinMax="4, 8" emitPerSec="0" numInitialParticle="1"
+			color="0.95, 0.95, 0.8, 1.0" colorEnd="0.85, 0.85, 0.5, 1.0"
+			lifeTimeMinMax="0.1, 0.15" 
+			emitTo="localSpace" range="Point" rangeRadius="0.0"
+			
+			scaleVelMinMax="0.01, 0.05"
+			scaleAccel="1" scaleAccelUntil="10 percent" scaleDeaccel="10.0" scaleDeaccelAfter="90 percent"
+			
+			velocityMinMax="0,0" velocityDirectionMin="-1,-1,-1" velocityDirectionMax = "1, 1, 1"		
+			accel="0" accelUntil="0 percent" deaccel="0" deaccelAfter="0 percent"
+			
+			fadeInUntil="0 percent" fadeOutAfter="80 percent"
+			
+			Intensity="1.0, 1.6"		
+		/>
+		
 	</ParticleEmitter>
 
 
@@ -79,10 +96,15 @@ a particle emitter without the id, this case you can use filename.
     * rotAccelUntil/rotDeaccelAfter : the time finishing/starting acc/deacc
  * fadeInUntil/fadeOutAfter : the time finishing fadein/fadeout
  * Intensity : intensity.
+ * color, colorEnd : specify color animation. Particle color will be interpolated by the particles life time.
 
 You can define one ore more `<ParticleTemplate>` to have a emitter emitting serveral
 types of particles.
 
+**Added 2015 Feb. - PointLight emitters**
+* `<ParticleTemplate>` 's attributes
+** pointLightRangeMinMax : specify this attribute when you want to spawn point lights.
+** color, colorEnd : specify point lights color.
 
 ## How to use in the engine
 
