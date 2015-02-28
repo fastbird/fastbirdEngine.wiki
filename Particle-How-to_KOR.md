@@ -103,8 +103,8 @@ Particle Emitter는 아래와 같이 정의됩니다. 아래 내용은 data/part
 
 **추가. 2015년 2월 - 포인트 라이트 에미터**
 * `<ParticleTemplate>` 의 속성
-** pointLightRangeMinMax : 포인트라이트의 범위를 지정합니다.
-** color, colorEnd : 포인트 라이트의 색상을 선택합니다.
+  ** pointLightRangeMinMax : 포인트라이트의 범위를 지정합니다.
+  ** color, colorEnd : 포인트 라이트의 색상을 선택합니다.
 
 ## 엔진에서 사용법
 
