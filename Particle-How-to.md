@@ -103,8 +103,8 @@ types of particles.
 
 **Added 2015 Feb. - PointLight emitters**
 * `<ParticleTemplate>` 's attributes
-** pointLightRangeMinMax : specify this attribute when you want to spawn point lights.
-** color, colorEnd : specify point lights color.
+  * pointLightRangeMinMax : specify this attribute when you want to spawn point lights.
+  * color, colorEnd : specify point lights color.
 
 ## How to use in the engine
 
