@@ -11,7 +11,7 @@
 '`'키를 눌러 콘솔을 열고, 'StartUIEditor'를 입력합니다. 그럼 화면 우측에 아래 스크린샷처럼 FBUIEditor가 실행됩니다.
 
 ![](http://jungwan.net/imgs/may/FBUIEditor.png)<br>
-[fastbird UI Editor]
+[FBUIEditor]
 
 종료를 할 때는 'KillUIEditor'를 콘솔에 입력합니다.
 
