@@ -4,6 +4,7 @@ Welcome to the fastbirdEngine wiki!
 
 English | Korean
 ---------- | ----------
+[[FBUIEditor user manual]] | [[FBUIEditor user manual(KOR)]]
 [[Point Light How to]] | [[Point Light How to(KOR)]]
 [[Physics How-to]] | [[Physics How-to(KOR)]]
 [[Gimp Layer Information exporter]] | [[Gimp Layer Information exporter(KOR)]]
