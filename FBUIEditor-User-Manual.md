@@ -1,4 +1,4 @@
-# fastbird UI Edito1r User Manual
+# FBUIEditor User Manual
 
 ## Preparations
 1. Compile fastbird engine.
