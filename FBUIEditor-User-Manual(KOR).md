@@ -1,4 +1,4 @@
-# fastbird UI Editor 사용자 매뉴얼
+# FBUIEditor 사용자 매뉴얼
 
 ## 준비사항
 1. fastbird engine을 컴파일합니다.
