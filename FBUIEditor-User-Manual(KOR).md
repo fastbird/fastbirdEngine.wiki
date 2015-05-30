@@ -2,7 +2,7 @@
 
 ## 준비사항
 1. fastbird engine을 컴파일합니다.
-2. http://blog.naver.com/jungwan82 에서 FBUIEditor를 다운로드합니다. 다운로드한 파일의 압축을 풀면
+2. [http://blog.naver.com/jungwan82](http://blogattach.naver.com/ed78f14a506667d0fc1d77497b95e893376d9b30/20150529_151_blogfile/jungwan82_1432887272014_F2xK9q_zip/FBUIEditor.zip?type=attachment) 에서 FBUIEditor를 다운로드합니다. 다운로드한 파일의 압축을 풀면
 'FBUIEditor.dll'과 스크립트 파일들이 들어있는 'FBUIEditorScript 폴더'가 생깁니다. 이 파일과 폴더를 게임 실행파일이 있는 경로(Engine.dll과 같은 위치)에 넣어줍니다.
 
 
