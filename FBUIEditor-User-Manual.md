@@ -2,7 +2,7 @@
 
 ## Preparations
 1. Compile fastbird engine.
-2. Download fastbird UI Editor from http://blog.naver.com/jungwan82/
+2. Download fastbird UI Editor from [this url](http://blogattach.naver.com/ed78f14a506667d0fc1d77497b95e893376d9b30/20150529_151_blogfile/jungwan82_1432887272014_F2xK9q_zip/FBUIEditor.zip?type=attachment)
 
 The zip-file contains 'FBUIEditor.dll' and 'FBUIEditorScript folder' which has editor script files. Put them into the game folder which is the same path level with Engine.dll
 
